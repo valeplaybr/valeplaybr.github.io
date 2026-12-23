@@ -31,7 +31,9 @@ h1 .neon{background:linear-gradient(92deg,#c4b5fd,#8b5cf6 45%,#e879f9);-webkit-b
 .card:active{transform:scale(.985)}
 .ph{position:relative;background:#fff;aspect-ratio:1/.94;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .ph img{width:100%;height:100%;object-fit:contain;padding:10px}
-.seal{position:absolute;top:12px;left:12px;background:linear-gradient(95deg,#f97316,#ef4444);color:#fff;font-size:13px;font-weight:900;letter-spacing:.06em;border-radius:999px;padding:7px 13px;box-shadow:0 6px 20px rgba(239,68,68,.55)}
+.ph.noimg{background:radial-gradient(420px 300px at 50% 35%,rgba(167,139,250,.55),transparent 65%),linear-gradient(160deg,#2a1656,#12082e)}
+.ph.noimg::after{content:"🎮";font-size:96px;filter:drop-shadow(0 12px 28px rgba(139,92,246,.65))}
+.seal{position:absolute;top:12px;left:12px;z-index:2;background:linear-gradient(95deg,#f97316,#ef4444);color:#fff;font-size:13px;font-weight:900;letter-spacing:.06em;border-radius:999px;padding:7px 13px;box-shadow:0 6px 20px rgba(239,68,68,.55)}
 .body{padding:17px;display:flex;flex-direction:column;gap:9px;flex:1}
 .name{font-size:17px;font-weight:750;line-height:1.35;min-height:46px}
 .badges{display:flex;flex-wrap:wrap;gap:6px}
@@ -66,8 +68,8 @@ footer b{color:#c4b5fd}
 <script>
 var N='https://valeplaybr.netlify.app/img/',S='https://s.shopee.com.br/';
 var P=[
-['Controle Sem Fio DualSense Midnight Black PS5','379,91','⭐ 4,9 · 1 mil+ vendidos','ESQUENTA|-21%|LOJA OFICIAL|FRETE GRÁTIS',N+'dualsense-midnight-black.webp','5K7B6s1t1J',1],
-['Controle Sem Fio DualSense Branco PS5','379,91','⭐ 4,9 · 3 mil+ vendidos','ESQUENTA|-21%|LOJA OFICIAL|FRETE GRÁTIS',N+'dualsense-branco.webp','5VQVeqQ8g0',1],
+['Controle Sem Fio DualSense Midnight Black PS5','379,91','⭐ 4,9 · 1 mil+ vendidos','ESQUENTA|-21%|LOJA OFICIAL|FRETE GRÁTIS',N+'controle-dualsense-midnight-black.jpg','5K7B6s1t1J',1],
+['Controle Sem Fio DualSense Branco PS5','379,91','⭐ 4,9 · 3 mil+ vendidos','ESQUENTA|-21%|LOJA OFICIAL|FRETE GRÁTIS',N+'controle-dualsense-branco.jpg','5VQVeqQ8g0',1],
 ['Controle Sem Fio DualSense Chroma Pearl PS5','412,91','⭐ 4,9 · 1 mil+ vendidos','ESQUENTA|-13%|LOJA OFICIAL|FRETE GRÁTIS',N+'dualsense-chroma-pearl.webp','4LEZ9lX0c3',1],
 ['Controle Sem Fio DualSense Cobalt Blue PS5','412,91','⭐ 4,9 · 1 mil+ vendidos','ESQUENTA|-13%|LOJA OFICIAL|FRETE GRÁTIS',N+'dualsense-cobalt-blue.webp','3B3y2Y5mB1',1],
 ['PlayStation Portal Midnight Black','1.359,00','','ESQUENTA|LOJA OFICIAL|FRETE GRÁTIS',N+'ps-portal-midnight-black.webp','9fHj9z3t9N',1],
@@ -75,7 +77,7 @@ var P=[
 ['Fone de ouvido Sony PULSE Elite PS5','849,91','⭐ 4,9 · 2 mil+ vendidos','-11%|LOJA OFICIAL|FRETE GRÁTIS',N+'pulse-elite.webp','9KsR3oJgqD',0],
 ['Monitor Gamer LG UltraGear 24 180Hz 1ms IPS','719,91','⭐ 4,9 · 2 mil+ vendidos','-20%|LOJA OFICIAL|FRETE GRÁTIS',N+'monitor-lg-ultragear-24.webp','8V5d6bH9fA',0],
 ['SSD Kingston NV3 1TB NVMe','1.039,00','⭐ 4,9 · 4 mil+ vendidos','-20%|LOJA OFICIAL|FRETE GRÁTIS',N+'ssd-kingston-nv3.webp','3g1s0dL3zL',0],
-['Controle sem fio Sony DualSense PS5','379,91','⭐ 4,9 · 4 mil+ vendidos','-20%|LOJA OFICIAL|FRETE GRÁTIS',N+'dualsense-branco-2.webp','5VQVeqs9vS',0],
+['Controle sem fio Sony DualSense PS5','379,91','⭐ 4,9 · 4 mil+ vendidos','-20%|LOJA OFICIAL|FRETE GRÁTIS',N+'controle-dualsense-branco.jpg','5VQVeqs9vS',0],
 ['Console PS5 Slim Digital + 2 Jogos','2.999,00','⭐ 4,9 · 1 mil+ vendidos','LOJA OFICIAL|FRETE GRÁTIS',N+'ps5-slim-digital.webp','1gFy9y7mG1',0],
 ['Console PS5 Slim com Leitor de Disco','3.269,00','','LOJA OFICIAL|FRETE GRÁTIS',N+'ps5-slim-disco.webp','9AMyWb6F9N',0],
 ['PlayStation Portal Branco','1.199,00','⭐ 4,9 · 2 mil+ vendidos','LOJA OFICIAL|FRETE GRÁTIS',N+'ps-portal-branco.webp','9fHj7y8bqP',0],
@@ -83,12 +85,12 @@ var P=[
 ['Nintendo Switch OLED Branco 64GB','1.999,00','⭐ 4,9 · 1 mil+ vendidos','FRETE GRÁTIS',N+'switch-oled-branco.webp','9AMyWb5r8e',0],
 ['Controle Nintendo Switch Pro','449,00','⭐ 4,9 · 500+ vendidos','FRETE GRÁTIS',N+'switch-pro-controller.webp','6Aj1kO3a4q',0],
 ['Xbox Series S 512GB','2.199,00','⭐ 4,9 · 1 mil+ vendidos','FRETE GRÁTIS',N+'xbox-series-s.webp','40bK2uU2c4',0],
-['Controle Xbox sem fio Carbon Black','359,00','⭐ 4,9 · 2 mil+ vendidos','FRETE GRÁTIS',N+'controle-xbox-carbon.webp','8pg4qD5s2c',0]
+['Controle Xbox sem fio Carbon Black','359,00','⭐ 4,9 · 2 mil+ vendidos','FRETE GRÁTIS',N+'controle-xbox-carbon-black.jpg','8pg4qD5s2c',0]
 ];
-function badge(b){var c=b.charAt(0)==='-'||b.indexOf('CUPOM')>-1?'badge hot':(b.indexOf('FRETE')===0?'badge free':'badge');var i=b.indexOf('FRETE')===0?'🚚 ':b.indexOf('LOJA')===0?'🏬 ':'🎟️ ';return '<span class="'+c+'">'+i+b+'</span>';}
+function badge(b){var c=b.charAt(0)==='-'?'badge hot':(b.indexOf('FRETE')===0?'badge free':'badge');var i=b.indexOf('FRETE')===0?'🚚 ':b.indexOf('LOJA')===0?'🏬 ':'🎟️ ';return '<span class="'+c+'">'+i+b+'</span>';}
 function card(p){return '<a class="card" href="'+S+p[5]+'" target="_blank" rel="sponsored noopener">'
 +'<div class="ph">'+(p[6]?'<span class="seal">🔥 ESQUENTA</span>':'')
-+'<img src="'+p[4]+'" alt="'+p[0]+'" loading="lazy" onerror="if(!this.dataset.r){this.dataset.r=1;this.src=this.src.slice(-4)===\'.jpg\'?this.src.replace(\'.jpg\',\'.webp\'):this.src.replace(\'.webp\',\'.jpg\')}"></div>'
++'<img src="'+p[4]+'" alt="'+p[0]+'" loading="lazy" onerror="if(!this.dataset.r){this.dataset.r=1;this.src=this.src.replace(\'.webp\',\'.jpg\')}else{this.parentNode.classList.add(\'noimg\');this.remove()}"></div>'
 +'<div class="body"><div class="name">'+p[0]+'</div><div class="badges">'+p[3].split('|').filter(function(b){return b!=='ESQUENTA';}).map(badge).join('')+'</div>'
 +(p[2]?'<div class="info">'+p[2]+'</div>':'')
 +'<div class="price"><b>R$ '+p[1]+'</b><small>no Pix</small></div>'
