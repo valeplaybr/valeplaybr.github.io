@@ -18,8 +18,6 @@ h1 .neon{background:linear-gradient(92deg,#c4b5fd,#8b5cf6 45%,#e879f9);-webkit-b
 .sub{font-size:clamp(17px,4.6vw,23px);color:#cfc6f5;font-weight:600}
 .banner{margin:26px auto 6px;max-width:820px;border-radius:22px;padding:20px 18px;background:linear-gradient(100deg,#f97316,#ef4444 48%,#a21caf);box-shadow:0 14px 44px rgba(239,68,68,.38),inset 0 1px 0 rgba(255,255,255,.35)}
 .banner h2{font-size:clamp(24px,6.4vw,38px);font-weight:900;text-shadow:0 2px 14px rgba(0,0,0,.35)}
-.coupons{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:13px}
-.coupons span{background:rgba(0,0,0,.34);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:800}
 .sec{display:flex;align-items:center;gap:12px;margin:38px 2px 18px;font-size:clamp(21px,5.4vw,29px);font-weight:900}
 .sec::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(167,139,250,.65),transparent)}
 .grid{display:grid;grid-template-columns:1fr;gap:20px}
@@ -33,7 +31,6 @@ h1 .neon{background:linear-gradient(92deg,#c4b5fd,#8b5cf6 45%,#e879f9);-webkit-b
 .ph img{width:100%;height:100%;object-fit:contain;padding:10px}
 .ph.noimg{background:radial-gradient(420px 300px at 50% 35%,rgba(167,139,250,.55),transparent 65%),linear-gradient(160deg,#2a1656,#12082e)}
 .ph.noimg::after{content:"🎮";font-size:96px;filter:drop-shadow(0 12px 28px rgba(139,92,246,.65))}
-.seal{position:absolute;top:12px;left:12px;z-index:2;background:linear-gradient(95deg,#f97316,#ef4444);color:#fff;font-size:13px;font-weight:900;letter-spacing:.06em;border-radius:999px;padding:7px 13px;box-shadow:0 6px 20px rgba(239,68,68,.55)}
 .body{padding:17px;display:flex;flex-direction:column;gap:9px;flex:1}
 .name{font-size:17px;font-weight:750;line-height:1.35;min-height:46px}
 .badges{display:flex;flex-wrap:wrap;gap:6px}
@@ -56,8 +53,7 @@ footer b{color:#c4b5fd}
 <span class="tag">🎮 @VALEPLAYBR</span>
 <h1>VALE <span class="neon">PLAY</span> BR</h1>
 <p class="sub">Achados gamer que valem a pena</p>
-<div class="banner"><h2>🔥 OFERTAS GAMER DE HOJE</h2>
-<div class="coupons"><span>🎟️ Cupom R$ 40 acima de R$ 329</span><span>🎟️ Cupom R$ 20 acima de R$ 189</span><span>🚚 Frete grátis acima de R$ 10</span></div></div>
+<div class="banner"><h2>🔥 OFERTAS GAMER DE HOJE</h2></div>
 </header>
 <h2 class="sec">🔥 Destaques do dia</h2>
 <main class="grid" id="hot"></main>
@@ -67,31 +63,29 @@ footer b{color:#c4b5fd}
 </div>
 <script>
 var N='https://valeplaybr.netlify.app/img/',S='https://s.shopee.com.br/';
-var P=[['Fone Sem Fio HAVIT H630BT Bluetooth 5.3 (até 55h)','132,05','4,9★ · 1 mil+ vendidos','FRETE GRÁTIS C/ CUPOM|BLUETOOTH 5.3|ATÉ 55H','https://down-br.img.susercontent.com/file/br-11134207-820m1-mrshcewqpoufd2','1CzMfCm8N',1], ['Headset Gamer JBL Quantum 100 M2 - Preto','189,05','4,9★ · 672 vendidos','FRETE GRÁTIS C/ CUPOM|HEADSET|MICROFONE DESTACÁVEL','https://down-br.img.susercontent.com/file/br-11134207-7r98o-mdltznnuilkp8b','3Vmr2Xue4c',1],
-['Controle PS5 Sony DualSense sem fio Midnight Black','379,91','4,9★ · 4mil+ vendidos','-44%|LOJA OFICIAL|FRETE GRÁTIS|CUPOM R$40 ACIMA DE R$329',N+'controle-dualsense-midnight-black.jpg','80FESmroYg',1],
-['Monitor Gamer AOC AGON G50 24" 144Hz 0,5ms IPS HDR10','624,68','5,0★ · 3mil+ vendidos','-42%|LOJA OFICIAL|CUPOM R$40 ACIMA DE R$329','https://down-br.img.susercontent.com/file/sg-11134201-821dz-mgmb5u4acpvs38','2BHRWBJeNH',1],
-['Controle Sem Fio Microsoft Xbox Series X|S Carbon Black','389,41','4,9★ · 2mil+ vendidos','-22%|LOJA OFICIAL|FRETE GRÁTIS|CUPOM R$40 ACIMA DE R$329',N+'controle-xbox-carbon-black.jpg','8Ks4rXHliU',1],
-['Headset Gamer Redragon Zeus Lite 53mm','201,31','4,9★ · 1mil+ vendidos','-47%|LOJA OFICIAL|FRETE GRÁTIS|CUPOM R$20 ACIMA DE R$189',N+'headset-redragon-zeus-lite.jpg','8poLSTbs7P',1],
-['Teclado Redragon Lakshmi 60% ABNT2 switch marrom','201,31','5,0★ (247 avaliações) · 480 vendidos','FRETE GRÁTIS C/ CUPOM|CUPOM R$20 ACIMA DE R$189','https://down-br.img.susercontent.com/file/sg-11134201-7rdxy-lz56i21g3r461a','9V436ssIjb',1],
-['Mouse Logitech G203 LIGHTSYNC RGB branco 8.000 DPI','118,75','5,0★ (11 avaliações) · 35 vendidos','LOJA OFICIAL|FRETE GRÁTIS C/ CUPOM',N+'mouse-logitech-g203-branco.webp','70MgWhRx8A',1],
-['Controle Ípega PG-9666T sem fio RGB','159,74','4,9★ (103 avaliações) · 196 vendidos','CUPOM 12% OFF|FRETE GRÁTIS C/ CUPOM','https://down-br.img.susercontent.com/file/sg-11134201-81zud-mikk43fjzh1e0f','1Cpn9AaW7'],
-['Controle Ípega PG-9777S sem fio RGB','218,54','4,8★ (202 avaliações) · 395 vendidos','FRETE GRÁTIS C/ CUPOM',N+'controle-ipega-pg-9777s.webp','9AR7tvYwVv'],
+var P=[
+['Fone Sem Fio HAVIT H630BT Bluetooth 5.3 (até 55h)','132,05','4,9★ · 1 mil+ vendidos','FRETE GRÁTIS C/ CUPOM|BLUETOOTH 5.3|ATÉ 55H','https://down-br.img.susercontent.com/file/br-11134207-820m1-mrshcewqpoufd2','1CzMfCm8N',1],
+['Headset Gamer JBL Quantum 100 M2 - Preto','177,81','4,9★ · Mega Byte Magazine Loja Oficial','LOJA OFICIAL|HEADSET|MICROFONE DESTACÁVEL','https://down-br.img.susercontent.com/file/br-11134207-7r98o-mdltznnuilkp8b','8VBYIUuaEv',1],
+['Controle PS5 Sony DualSense sem fio Midnight Black','379,05','5,0★ · 4mil+ vendidos · KaBuM Loja Oficial','LOJA OFICIAL|PS5|SEM FIO',N+'controle-dualsense-midnight-black.jpg','8Ks86BvDZs',1],
+['Headset Gamer TGT Diver V2 Rainbow','60,90','4,9★ (4,4mil avaliações) · 9mil+ vendidos · Pichau Loja Oficial','-65%|LOJA OFICIAL|RAINBOW','https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/t/g/tgt-dvr-rgb026445455.jpg','9ARF5is2sz',1],
+['Teclado Mecânico TGT Sherman V3 Rainbow ABNT2','97,76','4,9★ (3,5mil avaliações) · 7mil+ vendidos · Pichau Loja Oficial','-74%|LOJA OFICIAL|ABNT2','https://media.pichau.com.br/media/catalog/product/cache/2f958555330323e505eba7ce930bdf27/t/g/tgt-shr-rbw0302553.jpg','8poOh6tJYx',1],
+['Controle Ípega PG-9666T sem fio RGB','158,12','4,9★ (103 avaliações) · 196 vendidos','CUPOM|OFERTA RELÂMPAGO HOJE|FRETE GRÁTIS C/ CUPOM','https://down-br.img.susercontent.com/file/sg-11134201-81zud-mikk43fjzh1e0f','1Cpn9AaW7',1],
+['Mouse Gamer TGT GM75 Rainbow','39,90','4,9★ (1,4mil avaliações) · 3mil+ vendidos · Pichau Loja Oficial','-61%|LOJA OFICIAL|RAINBOW','https://media.pichau.com.br/media/catalog/product/cache/2f958555330323e505eba7ce930bdf27/t/g/tgt-gm75-bl0102545.jpg','8fUyUntwtu',1],
+['Monitor Gamer AOC AGON G50 24" 144Hz 0,5ms IPS HDR10','624,68','5,0★ · 3mil+ vendidos','LOJA OFICIAL|144HZ|IPS','https://down-br.img.susercontent.com/file/sg-11134201-821dz-mgmb5u4acpvs38','2BHRWBJeNH',1],
+['Controle Sem Fio Microsoft Xbox Series X|S Carbon Black','389,41','4,9★ · 2mil+ vendidos','LOJA OFICIAL|FRETE GRÁTIS',N+'controle-xbox-carbon-black.jpg','8Ks4rXHliU'],
+['Headset Gamer Redragon Zeus Lite 53mm','201,31','4,9★ · 1mil+ vendidos','LOJA OFICIAL|FRETE GRÁTIS',N+'headset-redragon-zeus-lite.jpg','8poLSTbs7P'],
+['Teclado Redragon Lakshmi 60% ABNT2 switch marrom','201,31','5,0★ (247 avaliações) · 480 vendidos','FRETE GRÁTIS C/ CUPOM','https://down-br.img.susercontent.com/file/sg-11134201-7rdxy-lz56i21g3r461a','9V436ssIjb'],
+['Mouse Logitech G203 LIGHTSYNC RGB branco 8.000 DPI','118,75','5,0★ (11 avaliações) · 35 vendidos','LOJA OFICIAL|FRETE GRÁTIS C/ CUPOM',N+'mouse-logitech-g203-branco.webp','70MgWhRx8A'],
 ['Suporte articulado ELG F80N p/ monitor 17-35 pol. pistão a gás','151,13','4,9★ (18 avaliações) · 73 vendidos','LOJA OFICIAL|FRETE GRÁTIS C/ CUPOM','https://down-br.img.susercontent.com/file/br-11134207-820m4-mt584b65tz454e','3VmoMEXHkV'],
 ['Mousepad Redragon Flick P031 grande 400x450mm','94,91','5,0★ (101 avaliações) · 214 vendidos','FRETE GRÁTIS C/ CUPOM','https://down-br.img.susercontent.com/file/br-11134207-7r98o-lqo3f5nndpnj41','3g6EYYNJGn'],
-['Headset Gamer HAVIT H2232d com fio - drivers 50mm, RGB','108,30','','LOJA OFICIAL|HEADSET|PC/NOTEBOOK',N+'headset-havit-h2232d.jpg','2qX7xWooq5'],
-['Controle PS5 Sony DualSense sem fio Branco (White)','431,21','','LOJA OFICIAL|PS5|SEM FIO',N+'controle-dualsense-branco.jpg','8VBU3ajGm1'],
 ['Mouse Gamer Redragon Storm M808 RGB 12400 DPI','128,16','','LOJA OFICIAL|12.400 DPI|RGB',N+'mouse-redragon-storm-m808.jpg','AUwX6zdT2Q'],
-['Microfone Gamer Fifine AmpliGame AM8 USB/XLR RGB','365,75','','LOJA OFICIAL|USB/XLR|RGB',N+'microfone-fifine-am8.jpg','7fCjsKXUqh'],
 ['Headset Gamer JBL Quantum 360 Wireless','380,00','','ENVIO FULL|SEM FIO 2.4 GHZ|BLUETOOTH',N+'headset-jbl-quantum-360.jpg','9V3wCZo97A'],
-['Mouse Gamer Redragon Cobra M711 RGB 12400 DPI','79,53','','LOJA OFICIAL|12400 DPI|RGB',N+'mouse-redragon-cobra-m711.jpg','8VBMD916c1'],
-
-
+['Mouse Gamer Redragon Cobra M711 RGB 12400 DPI','79,53','','LOJA OFICIAL|12400 DPI|RGB',N+'mouse-redragon-cobra-m711.jpg','8VBMD916c1']
 ];
-function badge(b){var c=b.charAt(0)==='-'||b.indexOf('CUPOM')>-1?'badge hot':(b.indexOf('FRETE')===0?'badge free':'badge');var i=b.indexOf('FRETE')===0?'🚚 ':b.indexOf('LOJA')===0?'🏬 ':'🎟️ ';return '<span class="'+c+'">'+i+b+'</span>';}
+function badge(b){var c=b.charAt(0)==='-'||b.indexOf('CUPOM')>-1||b.indexOf('RELÂMPAGO')>-1?'badge hot':(b.indexOf('FRETE')===0?'badge free':'badge');var i=b.indexOf('FRETE')===0?'🚚 ':b.indexOf('LOJA')===0?'🏬 ':'🎟️ ';return '<span class="'+c+'">'+i+b+'</span>';}
 function card(p){return '<a class="card" href="'+S+p[5]+'" target="_blank" rel="sponsored noopener">'
-+'<div class="ph">'+''
-+'<img src="'+p[4]+'" alt="'+p[0]+'" loading="lazy" onerror="if(!this.dataset.r){this.dataset.r=1;this.src=this.src.replace(\'.webp\',\'.jpg\')}else{this.parentNode.classList.add(\'noimg\');this.remove()}"></div>'
-+'<div class="body"><div class="name">'+p[0]+'</div><div class="badges">'+p[3].split('|').filter(function(b){return b!=='ESQUENTA';}).map(badge).join('')+'</div>'
++'<div class="ph"><img src="'+p[4]+'" alt="'+p[0]+'" loading="lazy" onerror="if(!this.dataset.r){this.dataset.r=1;this.src=this.src.replace(\'.webp\',\'.jpg\')}else{this.parentNode.classList.add(\'noimg\');this.remove()}"></div>'
++'<div class="body"><div class="name">'+p[0]+'</div><div class="badges">'+p[3].split('|').map(badge).join('')+'</div>'
 +(p[2]?'<div class="info">⭐ '+p[2]+'</div>':'')
 +'<div class="price"><b>R$ '+p[1]+'</b><small>no Pix</small></div>'
 +'<span class="btn">Ver oferta na Shopee ➜</span></div></a>';}
