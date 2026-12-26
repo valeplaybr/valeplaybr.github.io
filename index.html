@@ -90,7 +90,7 @@ function card(p){return '<a class="card" href="'+S+p[5]+'" target="_blank" rel="
 +(p[2]?'<div class="info">⭐ '+p[2]+'</div>':'')
 +'<div class="price"><b>R$ '+p[1]+'</b><small>no Pix</small></div>'
 +'<span class="btn">Ver oferta na Shopee ➜</span></div></a>';}
-document.getElementById('hot').innerHTML=P.filter(function(p){return p[6];}).map(card).join('');
+/* Ordem de montagem: processador, placa-mãe, SSD, fonte, gabinete, fans, monitor, mouse, teclado, headset, controle e demais; preço crescente na categoria. */ function rank(p){var n=p[0].toLowerCase();var k=['processador','placa-mãe','ssd','fonte','gabinete','kit ventoinhas','monitor','mouse','teclado','headset','controle'];for(var i=0;i<k.length;i++){if(n.indexOf(k[i])==0)return i;}if(n.indexOf('fone')==0)return 9;return 11;} function preco(p){return parseFloat(p[1].replace(/\./g,'').replace(',','.'))||0;} P.sort(function(a,b){return rank(a)-rank(b)||preco(a)-preco(b);}); document.getElementById('hot').innerHTML=P.filter(function(p){return p[6];}).map(card).join('');
 document.getElementById('more').innerHTML=P.filter(function(p){return !p[6];}).map(card).join('');
 </script>
 </body>
